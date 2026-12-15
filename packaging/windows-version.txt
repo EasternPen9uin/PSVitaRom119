@@ -1,0 +1,16 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(0, 1, 0, 0), prodvers=(0, 1, 0, 0),
+                   mask=0x3f, flags=0x2, OS=0x40004, fileType=0x1,
+                   subtype=0x0, date=(0, 0)),
+  kids=[StringFileInfo([StringTable('040904B0', [
+    StringStruct('CompanyName', 'PSVitaRom119 contributors'),
+    StringStruct('FileDescription', 'PS Vita archive inspection and repair'),
+    StringStruct('FileVersion', '0.1.0'),
+    StringStruct('InternalName', 'PSVitaRom119'),
+    StringStruct('LegalCopyright', 'Copyright 2026 PSVitaRom119 contributors'),
+    StringStruct('OriginalFilename', 'PSVitaRom119.exe'),
+    StringStruct('ProductName', 'PSVitaRom119'),
+    StringStruct('ProductVersion', '0.1.0')
+  ])]), VarFileInfo([VarStruct('Translation', [1033, 1200])])]
+)
